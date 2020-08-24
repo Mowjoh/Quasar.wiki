@@ -4,8 +4,9 @@ Here's the Mod Management tab
 It displays every mod you've downloaded through Quasar.
 The files are stored in your My Documents folder.
 
-Selecting an item allows you to display more information about the mod.
-With the blue controls, you can filter what items will appear in the list
+Selecting an item allows you to display more information about the mod.  
+
+With the blue controls, you can filter what items will appear in the list  
 _Please note that filtering is accessible once you select a game with the home menu on the left_
 
 With the red controls, from left to right you can :
