@@ -1,5 +1,5 @@
 Here's the Build Page :
-![Content](https://user-images.githubusercontent.com/12461420/91086802-b44d6f80-e64f-11ea-8150-d6ea523decdf.png)
+![Content](https://user-images.githubusercontent.com/12461420/91102426-6b0a1980-e669-11ea-9725-2db35d869c19.png)
 
 It allows you to put whatever's assigned, how it's assigned, on your SD so you can use your mods.  
 
@@ -20,6 +20,8 @@ _These options are necessary only when selecting Local Transfer_
 Blue Controls :
 _These options are necessary only when selecting Wireless Transfer_
 * Enter your IP and Port that are necessary for FTP to work
+* Select if you have an anonymous FTP connection or one that uses a Username and Password
+* Fields to enter said Username and Password
 * Test the connection. I encourage you to do so before building to make sure Quasar manages to connect to your Switch
 
 Orange Controls :
