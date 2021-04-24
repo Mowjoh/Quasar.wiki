@@ -7,8 +7,11 @@ The files are stored in your "My Documents\Quasar" folder or in the selected loc
 
 Selecting an item allows you to display more information about the mod.  
 
-You can filter items up top by either selecting it's type, or by typing either the name or the category of the mod in the box.
+### Filtering
+You can filter items up top by either selecting it's type, or by typing either the name or the category of the mod in the box.  
+Pressing the little X will reset the filters
 
+### Mod Actions
 With the controls within the list, from left to right you can :
 * Add / Remove the mod from your workspace (+ will add, X will remove)
 * Show the files Quasar downloaded
