@@ -1,15 +1,15 @@
-Here's the Mod Management tab
-![Content Management](https://user-images.githubusercontent.com/12461420/91085481-d0501180-e64d-11ea-96c7-8dd9a2c7164a.png)
+Here's the Overview tab
+
+![image](https://user-images.githubusercontent.com/12461420/115962420-98220b00-a51b-11eb-9e0e-10e1f858bd00.png)
 
 It displays every mod you've downloaded through Quasar.
-The files are stored in your My Documents folder.
+The files are stored in your "My Documents\Quasar" folder or in the selected location.
 
 Selecting an item allows you to display more information about the mod.  
 
-With the blue controls, you can filter what items will appear in the list  
-_Please note that filtering is accessible once you select a game with the home menu on the left_
+You can filter items up top by either selecting it's type, or by typing either the name or the category of the mod in the box.
 
-With the red controls, from left to right you can :
-* Minimize the opened mod
+With the controls within the list, from left to right you can :
+* Add / Remove the mod from your workspace (+ will add, X will remove)
 * Show the files Quasar downloaded
 * Delete the mod from your library
