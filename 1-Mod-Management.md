@@ -16,3 +16,7 @@ With the controls within the list, from left to right you can :
 * Add / Remove the mod from your workspace (+ will add, X will remove)
 * Show the files Quasar downloaded
 * Delete the mod from your library
+
+### Adding a mod manually
+_You can only see this with the creator mode enabled in the settings_  
+This will add a Manual Mod to the list. Select that element then you will see a button to provide files for it.
