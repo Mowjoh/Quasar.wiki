@@ -1,9 +1,8 @@
-Here's the Overview tab
+Here's the Overview tab, this is where you can view all the mods that are downloaded and managed through Quasar
 
 ![image](https://user-images.githubusercontent.com/12461420/115962420-98220b00-a51b-11eb-9e0e-10e1f858bd00.png)
 
-It displays every mod you've downloaded through Quasar.
-The files are stored in your "My Documents\Quasar" folder or in the selected location.
+The mod files are stored in your "My Documents\Quasar" folder or in the selected location.
 
 Selecting an item allows you to display more information about the mod.  
 
