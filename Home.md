@@ -7,7 +7,7 @@ This message will be gone when updated. In the mean time, don't hesitate to join
 ## Help with understanding the tabs
 
 * [Overview](https://github.com/Mowjoh/Quasar/wiki/1-Mod-Management)
-* [Content-outdated](https://github.com/Mowjoh/Quasar/wiki/2-Content-Management)
+* [Content](https://github.com/Mowjoh/Quasar/wiki/2-Content-Management)
 * [Management-outdated](https://github.com/Mowjoh/Quasar/wiki/3-Assignations)
 * [File Transfer-outdated](https://github.com/Mowjoh/Quasar/wiki/4---Build)
 * [Workspaces-outdated](https://github.com/Mowjoh/Quasar/wiki/5-Settings)
