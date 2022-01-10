@@ -27,12 +27,12 @@ If you want to transfer your mods to a specific folder on your computer, please 
 * Paste the path of the folder you want to transfer to
 * Press enter to validate and save the path
 
-## Downloads
+## Downloads and Transfers
 
 Next, please download some mods on Gamebanana with the Quasar download buttons.  
 (You might need to allow your browser to use Quasar when clicking those links)
 
-When your mods appear in Quasar and are downloaded, use the Transfer Mods button.
+When your mods appear in Quasar and are downloaded in the Library tab, use the Transfer Mods button.
 The transfer window will show and Quasar will transfer the mods as setup above.
 
 Then, feel free to use those mods with ARCropolis as you like !
