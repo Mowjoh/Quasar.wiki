@@ -14,7 +14,6 @@ If you want help setting up what you need with Quasar, please check here
 * [Assignments](https://github.com/Mowjoh/Quasar/wiki/2---Assignments)
 * [Settings](https://github.com/Mowjoh/Quasar/wiki/3---Settings)
 
-## Various help
-
-## F.A.Q
-Here's a [F.A.Q](https://github.com/Mowjoh/Quasar/wiki/4---F.A.Q) for the app, if you're having issues, please check there first
+## I'm having issues, can you help ?
+I try to be available to help users on [Quasar's discord server](https://discord.gg/e3KzBz3).  
+You can also post an issue on this repo
