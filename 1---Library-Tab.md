@@ -19,3 +19,7 @@ With the controls within the list, from left to right you can :
 ### Adding a mod manually
 This will add a Manual Mod to the list. Select that element then you will see a button to provide files for it.  
 You can also rename those mods with the little pencil button.
+
+### Transfers
+Use the Start Transfer button to do just that, a transfer window will be shown so you know how it's going.  
+If there are issues, they will be displayed in the console at the bottom 
