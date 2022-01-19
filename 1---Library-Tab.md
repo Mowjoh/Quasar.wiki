@@ -1,6 +1,6 @@
 Here's the Library tab, this is where you can view all the mods that are downloaded and managed through Quasar
 
-![image](https://user-images.githubusercontent.com/12461420/148811803-28a6667c-057e-4b5b-ae97-bcaca9c02112.png)
+![image](https://user-images.githubusercontent.com/12461420/150200259-59ca4c6b-dd2a-4642-8ab2-c2a802e41fe5.png)
 
 The mod files are stored in your "My Documents\Quasar" folder or in the selected location.
 
